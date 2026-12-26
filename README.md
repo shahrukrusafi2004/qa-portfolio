@@ -23,3 +23,8 @@ Playwright, JavaScript, Node.js, GitHub, GitHub Codespaces, spreadsheet for test
 ## About this project
 
 I am learning software testing. I built this project step by step with the help of an AI assistant while learning test cases, bug reports and test automation.
+
+## Documents
+
+- [Manual test cases](TEST_CASES.md)
+- [Bug reports](BUG_REPORTS.md)
